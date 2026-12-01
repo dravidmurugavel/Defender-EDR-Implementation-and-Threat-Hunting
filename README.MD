@@ -1,4 +1,4 @@
-# Project: Endpoint Detection and Response (EDR) Implementation and Threat Hunting
+# Project: Defender EDR Implementation and Threat Hunting
 
 ## Project Overview
 This repository documents my hands-on deployment, configuration, and operational testing of Microsoft Defender for Endpoint. The objective was to establish a baseline EDR environment, simulate real-world attack techniques, and perform end-to-end incident investigation to validate detection capabilities and refine Security Operations (SecOps) response procedures.
